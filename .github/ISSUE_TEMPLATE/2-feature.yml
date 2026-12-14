@@ -29,5 +29,6 @@ body:
     id: scope
     attributes:
       label: Out of scope
+      description: Related work this issue does not cover.
     validations:
       required: false
