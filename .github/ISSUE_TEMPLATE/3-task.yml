@@ -1,0 +1,33 @@
+name: Task
+description: Planned work, such as maintenance, documentation or a follow-up.
+type: Task
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What and why
+      description: The work to do and the reason for it, with links to related issues or pull requests.
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      description: The steps, if you already know them.
+      placeholder: "- [ ] "
+    validations:
+      required: false
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: The results that show it is finished, one per line.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Out of scope
+      description: Related work this issue does not cover.
+    validations:
+      required: false

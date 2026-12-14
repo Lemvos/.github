@@ -1,0 +1,46 @@
+name: Bug report
+description: Something does not work as it should.
+type: Bug
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not report a security vulnerability here. Report it privately to the maintainers.
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happens
+      description: The behavior you see, how often, and what it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: The exact commands in order, with any configuration you changed. If you cannot reproduce it, say what was running when it happened.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Version and setup
+      description: Version or commit, operating system and hardware. For ROS 2, also the distribution, and ROS_DOMAIN_ID if it is not the default.
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Logs and additional information
+      description: Logs as text, the last version that worked, the cause or a fix if you know it. Remove passwords, keys and other private data.
+    validations:
+      required: false
